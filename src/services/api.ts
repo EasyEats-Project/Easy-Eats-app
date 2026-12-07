@@ -4,7 +4,9 @@ import type { Pedido, StatusPedido, PaginaPedidos } from "../types/pedido";
 import type { Categoria } from "../types/categoria";
 import type { Mesa } from "../types/mesa";
 
-const API_URL = process.env.EXPO_PUBLIC_API_URL ?? "http://192.168.0.107:8080";
+const API_URL =
+  process.env.EXPO_PUBLIC_API_URL ??
+  "https://easy-eats-api-production.up.railway.app";
 
 export class ApiError extends Error {
   status: number;
